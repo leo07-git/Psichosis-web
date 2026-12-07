@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psychosis – Videojuego de terror psicológico</title>
+<meta name="description" content="Psychosis: un niño, un psiquiátrico abandonado y criaturas que quizá solo existen en su mente. Juega gratis en el navegador.">
+<meta property="og:title" content="Psychosis">
+<meta property="og:description" content="Terror psicológico y supervivencia en primera persona. Juega en el navegador.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#inicio">PSYCHOSIS</a>
+  <nav>
+    <a href="#jugar">Jugar</a>
+    <a href="#trailer">Tráiler</a>
+    <a href="#descargas">Descargas</a>
+    <a href="#historia">Historia</a>
+    <a href="#equipo">Equipo</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <p class="kicker">Terror psicológico · Supervivencia · Primera persona</p>
+      <h1 class="sr-only">PSYCHOSIS</h1>
+      <p class="lead">Leo tiene 10 años y acepta un reto: entrar a un psiquiátrico abandonado. Las puertas se cierran a sus espaldas. Dentro, algo lo espera... o quizá solo está en su mente.</p>
+      <div class="cta">
+        <a class="btn primary" href="#jugar">▶ Jugar ahora</a>
+        <a class="btn" href="#trailer">Ver tráiler</a>
+        <a class="btn" href="#descargas">Descargar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== JUGAR ===================== -->
+  <section id="jugar">
+    <h2>Jugar en el navegador</h2>
+    <p class="sub">Sin instalar nada. Recomendado: Chrome, Edge o Firefox en computadora, con teclado y mouse.</p>
+
+    <div class="player" id="player">
+      <div class="poster" id="poster" style="background-image:url('img/hero.jpg')">
+        <button class="btn primary big" id="playBtn">▶ Iniciar el juego</button>
+        <p class="hint">La primera carga puede tardar unos segundos.</p>
+      </div>
+      <iframe id="game" title="Psychosis" allow="fullscreen; autoplay; gamepad" allowfullscreen hidden></iframe>
+    </div>
+    <div class="player-tools">
+      <button class="btn" id="fsBtn">⛶ Pantalla completa</button>
+      <a class="btn" href="play/index.html" target="_blank" rel="noopener">Abrir en otra pestaña</a>
+    </div>
+
+    <h3>Controles</h3>
+    <div class="controls">
+      <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Moverse</span></div>
+      <div><kbd>Mouse</kbd><span>Mirar a tu alrededor</span></div>
+      <div><kbd>E</kbd><span>Recoger, leer notas y abrir la puerta</span></div>
+      <div><kbd>F</kbd><span>Encender o apagar la linterna</span></div>
+      <div><kbd>Clic izq.</kbd><span>Lanzar una piedra (aturde y distrae)</span></div>
+      <div><kbd>Esc</kbd><span>Pausa</span></div>
+    </div>
+    <p class="note">Haz clic dentro del juego para capturar el mouse. Objetivo: encuentra las <strong>4 llaves</strong>, lee las notas del hospital y escapa por la puerta principal. Si tu <strong>cordura</strong> llega a cero, pierdes.</p>
+  </section>
+
+  <!-- ===================== TRÁILER ===================== -->
+  <section id="trailer" class="alt">
+    <h2>Tráiler</h2>
+    <p class="sub">Material real del videojuego.</p>
+    <div class="video">
+      <video id="trailerVideo" controls preload="metadata" poster="img/hero.jpg">
+        <source src="trailer/trailer.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <p class="video-missing" id="videoMissing" hidden>El tráiler todavía no está disponible.</p>
+    </div>
+  </section>
+
+  <!-- ===================== DESCARGAS ===================== -->
+  <section id="descargas">
+    <h2>Descargas</h2>
+    <p class="sub">Todo lo necesario para jugar sin conexión y conocer el diseño del juego.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Versión ejecutable (Windows)</h3>
+        <p>Descarga el archivo ZIP, descomprímelo y abre <code>Psychosis.exe</code>. No requiere instalación.</p>
+        <ul>
+          <li>Windows 10 u 11 (64 bits)</li>
+          <li>Teclado y mouse</li>
+          <li>Pantalla completa recomendada</li>
+        </ul>
+        <a class="btn primary" href="downloads/Psychosis_Windows.zip" download>⬇ Descargar ejecutable</a>
+      </article>
+      <article class="card">
+        <h3>Game Design Document (PDF)</h3>
+        <p>Concepto, reglas, mecánicas, personajes, interfaz, comportamiento automático, aportes del equipo y recursos utilizados.</p>
+        <ul>
+          <li>Formato PDF</li>
+          <li>Coincide con la versión publicada</li>
+        </ul>
+        <a class="btn primary" href="downloads/Psychosis_GDD.pdf" download>⬇ Descargar GDD</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== HISTORIA ===================== -->
+  <section id="historia" class="alt">
+    <h2>La historia</h2>
+    <div class="story">
+      <img src="img/historia.jpg" alt="Leo frente al hospital psiquiátrico abandonado">
+      <div>
+        <p>Leopoldo de Nardo, <em>Leo</em>, es un niño tímido que vive solo con su madre y nunca conoció a su padre. Sufre bullying por las alucinaciones que lo acompañan desde pequeño.</p>
+        <p>Desesperado por impresionar a otros niños, acepta entrar solo a un hospital psiquiátrico abandonado de su pueblo, en el Beni. Al cruzar la puerta, esta se cierra de golpe. Nadie responde a sus gritos.</p>
+        <p>Para escapar deberá encontrar <strong>cuatro llaves</strong>, descifrar lo que ocurrió en el hospital a través de las notas que dejó el personal y sobrevivir a las criaturas que lo acechan. Al salir, descubrirá una verdad que lo cambia todo… o no.</p>
+      </div>
+    </div>
+
+    <h3>Mecánicas</h3>
+    <div class="grid">
+      <div class="tile"><h4>Linterna con batería</h4><p>La batería se agota. Encuentra pilas y decide cuándo encender la luz.</p></div>
+      <div class="tile"><h4>Piedras</h4><p>Lánzalas para aturdir a un enemigo o distraerlo con el ruido.</p></div>
+      <div class="tile"><h4>Cordura</h4><p>Los ataques de las criaturas reducen tu cordura. Si llega a cero, pierdes.</p></div>
+      <div class="tile"><h4>Enemigos con IA</h4><p>Patrullan, te ven, te persiguen, te buscan… y se levantan de nuevo tras caer.</p></div>
+      <div class="tile"><h4>Notas y lore</h4><p>Seis documentos revelan el pasado del Hospital San Agustín.</p></div>
+      <div class="tile"><h4>Final ambiguo</h4><p>Un informe médico pone en duda lo que viviste dentro.</p></div>
+    </div>
+
+    <h3>Las criaturas</h3>
+    <div class="grid three">
+      <div class="tile"><h4>Loquito</h4><p>Un hombre que sonríe sin parar mientras te sigue.</p></div>
+      <div class="tile"><h4>Mujer de Lava</h4><p>Una figura de brasas que ilumina los pasillos de noche.</p></div>
+      <div class="tile"><h4>Monstruo de Mantas</h4><p>Una masa cubierta de sábanas que se mueve en la oscuridad.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== EQUIPO ===================== -->
+  <section id="equipo">
+    <h2>Equipo</h2>
+    <p class="sub">Proyecto final de Game Development · Docente: Grover Soria</p>
+    <ul class="team">
+      <li>Fernandez Iñiguez Leonardo</li>
+      <li>Silva Calderon Miguel Oscar</li>
+      <li>Saavedra Mancilla Jhoselyn Valery</li>
+    </ul>
+    <p class="note">Hecho con Unity 6 (URP). Los recursos propios y de terceros, junto con sus fuentes, están detallados en el GDD descargable.</p>
+  </section>
+</main>
+
+<footer>
+  <strong>PSYCHOSIS</strong> · Videojuego de terror psicológico · Game Development · 2026
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
