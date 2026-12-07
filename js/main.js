@@ -21,11 +21,22 @@
     if (req) req.call(el);
   });
 
-  // Si el tráiler no está subido todavía, se avisa en vez de mostrar un reproductor roto.
+  // Si el tráiler no carga, se reintenta una vez saltándose la copia guardada del navegador;
+  // solo si vuelve a fallar se muestra el aviso.
   var video = document.getElementById('trailerVideo');
   var missing = document.getElementById('videoMissing');
   var source = video.querySelector('source');
+  var retried = false;
   function showMissing() { video.hidden = true; missing.hidden = false; }
-  source.addEventListener('error', showMissing);
-  video.addEventListener('error', showMissing);
+  function onVideoError() {
+    if (!retried) {
+      retried = true;
+      source.setAttribute('src', 'trailer/trailer.mp4?r=' + Date.now());
+      video.load();
+      return;
+    }
+    showMissing();
+  }
+  source.addEventListener('error', onVideoError);
+  video.addEventListener('error', onVideoError);
 })();
